@@ -9,8 +9,8 @@ import os
 
 # Draft call, revised after the candidate tournament.
 ENTRY = (
-    "BTC $47,640 on Friday Dec 18: $2.47B of options expire at "
-    "$51,000 max pain, so dealer hedging, not spot demand, lifts it."
+    "BTC $47,640 on Fri Dec 18: $2.47B options expire at $51,000 max pain "
+    "— dealer pinning lifts BTC from $45,242, but weak spot demand caps it short."
 )
 
 
